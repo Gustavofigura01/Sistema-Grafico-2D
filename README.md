@@ -21,7 +21,7 @@
 
 ## 📋 Sobre o Projeto
 
-Sistema Gráfico Iterativo 2D desenvolvido como projeto acadêmico para a disciplina de Computação Gráfica na **UTFPR - Campus Toledo**. O sistema implementa conceitos fundamentais de computação gráfica 2D, incluindo estruturas de dados para malhas poligonais, transformações geométricas, viewport e algoritmos de clipping e rasterização.
+Sistema Gráfico Iterativo 2D desenvolvido como projeto acadêmico para a disciplina de Computação Gráfica na **UTFPR**. O sistema implementa conceitos fundamentais de computação gráfica 2D, incluindo estruturas de dados para malhas poligonais, transformações geométricas, viewport e algoritmos de clipping e rasterização.
 
 ### 🎯 Objetivos Atendidos
 
@@ -48,12 +48,12 @@ Sistema Gráfico Iterativo 2D desenvolvido como projeto acadêmico para a discip
 - Exportação de cenas modificadas
 
 ### 🔄 Transformações Geométricas
-| Transformação | Tecla | Descrição |
-|---------------|-------|-----------|
-| Translação | `W` `A` `S` `D` | Move o objeto selecionado |
-| Rotação | `Q` `E` | Rotaciona em torno do centro |
-| Escala | `+` `-` | Aumenta/diminui o tamanho |
-| Cisalhamento | `H` `J` | Cisalhamento horizontal |
+| Transformação | Descrição |
+|---------------|-----------|
+| Translação | Move o objeto selecionado |
+| Rotação | Rotaciona em torno do centro |
+| Escala | Aumenta/diminui o tamanho |
+| Cisalhamento | Cisalhamento horizontal |
 
 ### 🎛️ Controles de Viewport
 | Ação | Controle |
@@ -211,7 +211,7 @@ Representação de malhas poligonais que permite:
 
 **Gustavo Figura**
 
-- 🎓 Engenharia de Computação - UTFPR Toledo
+- 🎓 Engenharia de Computação
 - 📧 GitHub: [@Gustavofigura01](https://github.com/Gustavofigura01)
 
 ---
@@ -224,10 +224,8 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 ## 🙏 Agradecimentos
 
-- UTFPR - Campus Toledo
+- UTFPR
 - Disciplina de Computação Gráfica
-- Professor(a) responsável pela disciplina
-
 ---
 
 <div align="center">
