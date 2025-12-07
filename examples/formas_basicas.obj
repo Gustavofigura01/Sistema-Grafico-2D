@@ -1,0 +1,39 @@
+# Formas Básicas 2D
+# Arquivo com múltiplos objetos para teste
+
+o quadrado
+v 0 0
+v 40 0
+v 40 40
+v 0 40
+f 1 2 3 4
+
+o triangulo
+v 60 0
+v 100 0
+v 80 35
+f 5 6 7
+
+o pentagono
+v 130 5
+v 150 0
+v 160 20
+v 145 38
+v 125 20
+f 8 9 10 11 12
+
+o hexagono
+v 200 10
+v 220 0
+v 240 10
+v 240 30
+v 220 40
+v 200 30
+f 13 14 15 16 17 18
+
+o losango
+v 280 20
+v 300 0
+v 320 20
+v 300 40
+f 19 20 21 22

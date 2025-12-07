@@ -1,0 +1,101 @@
+# Wireframes e Linhas
+# Demonstra uso de linhas (l) além de faces (f)
+
+o cubo_wireframe
+v 0 0
+v 50 0
+v 50 50
+v 0 50
+v 15 15
+v 65 15
+v 65 65
+v 15 65
+# Base
+l 1 2
+l 2 3
+l 3 4
+l 4 1
+# Topo
+l 5 6
+l 6 7
+l 7 8
+l 8 5
+# Conexões
+l 1 5
+l 2 6
+l 3 7
+l 4 8
+
+o piramide_wireframe
+v 100 0
+v 150 0
+v 150 50
+v 100 50
+v 125 75
+# Base
+l 9 10
+l 10 11
+l 11 12
+l 12 9
+# Arestas laterais
+l 9 13
+l 10 13
+l 11 13
+l 12 13
+
+o grade
+v 200 0
+v 200 60
+l 14 15
+v 220 0
+v 220 60
+l 16 17
+v 240 0
+v 240 60
+l 18 19
+v 200 0
+v 240 0
+l 20 21
+v 200 20
+v 240 20
+l 22 23
+v 200 40
+v 240 40
+l 24 25
+v 200 60
+v 240 60
+l 26 27
+
+o asterisco
+v 300 30
+v 340 30
+l 28 29
+v 320 10
+v 320 50
+l 30 31
+v 306 16
+v 334 44
+l 32 33
+v 306 44
+v 334 16
+l 34 35
+
+o espiral
+v 400 30
+v 405 35
+l 36 37
+v 405 35
+v 395 40
+l 38 39
+v 395 40
+v 410 45
+l 40 41
+v 410 45
+v 390 50
+l 42 43
+v 390 50
+v 415 55
+l 44 45
+v 415 55
+v 385 60
+l 46 47

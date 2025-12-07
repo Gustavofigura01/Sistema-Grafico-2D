@@ -1,0 +1,40 @@
+# Estrela de 5 pontas
+# Usando coordenadas calculadas para uma estrela perfeita
+
+o estrela_5pontas
+# Pontas externas e internas alternadas
+v 50 100
+v 38 62
+v 0 62
+v 30 38
+v 19 0
+v 50 25
+v 81 0
+v 70 38
+v 100 62
+v 62 62
+f 1 2 3 4 5 6 7 8 9 10
+
+o estrela_pequena
+v 150 80
+v 144 65
+v 128 65
+v 140 55
+v 135 40
+v 150 50
+v 165 40
+v 160 55
+v 172 65
+v 156 65
+f 11 12 13 14 15 16 17 18 19 20
+
+o estrela_6pontas
+# Estrela de Davi (dois triângulos)
+v 250 90
+v 220 40
+v 280 40
+f 21 22 23
+v 250 30
+v 220 80
+v 280 80
+f 24 25 26

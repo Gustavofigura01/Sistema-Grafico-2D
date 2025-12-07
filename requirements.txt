@@ -1,0 +1,4 @@
+# Sistema Gráfico Iterativo 2D
+# Dependências do projeto
+
+numpy>=1.20.0
